@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Register for Cultural Fest 2026 events. No account needed.">
+  <title>Register | Cultural Fest 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Cultural Fest 2026</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="register.html" class="active" aria-current="page">Register</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="container">
+        <h1>Join the celebration</h1>
+        <p class="lead">Complete the form to register for your preferred event.</p>
+      </div>
+    </section>
+
+    <section class="container section">
+      <form id="register-form" class="form-card" novalidate>
+        <div class="form-grid">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Enter full name" data-rule="name">
+          <span class="error" id="name-error" role="alert"></span>
+          
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="Enter email address" data-rule="email">
+          <span class="error" id="email-error" role="alert"></span>
+          
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number" data-rule="phone">
+          <span class="error" id="phone-error" role="alert"></span>
+          
+        </div>
+        <div class="field">
+          <label for="year">Year of study</label>
+          <select id="year" name="year" data-rule="select">
+            <option value="">Select your year</option>
+            <option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option>
+          </select>
+          <span class="error" id="year-error" role="alert"></span>
+          
+        </div>
+        <div class="field">
+          <label for="eventType">Preferred event type</label>
+          <select id="eventType" name="eventType" data-rule="select-event">
+            <option value="">Select an event type</option>
+            <option>Music</option><option>Dance</option><option>Drama</option><option>Art</option>
+          </select>
+          <span class="error" id="eventType-error" role="alert"></span>
+          
+        </div>
+        </div>
+        <button type="submit" class="btn">Register</button>
+        <p id="form-success" class="success" role="status" hidden></p>
+      </form>
+      <p class="small">We ask only for the details needed to register. Nothing is stored in this prototype.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Cultural Fest 2026</strong> &middot; Group B10 &middot; NIET Greater Noida</p>
+      <p class="small">Course: Web Designing (DCSE0152). Student prototype with sample data.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

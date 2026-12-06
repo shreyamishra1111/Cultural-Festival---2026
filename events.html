@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Cultural Fest 2026 events by category with date, venue and last date to register.">
+  <title>Events | Cultural Fest 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Cultural Fest 2026</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html" class="active" aria-current="page">Events</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="container">
+        <h1>Events</h1>
+        <p class="lead">Filter by category to find what suits you. All data on this page is sample data.</p>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="filters" role="group" aria-label="Filter events by category">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="Music" aria-pressed="false">Music</button>
+        <button type="button" class="filter-btn" data-filter="Dance" aria-pressed="false">Dance</button>
+        <button type="button" class="filter-btn" data-filter="Drama" aria-pressed="false">Drama</button>
+        <button type="button" class="filter-btn" data-filter="Art" aria-pressed="false">Art</button>
+      </div>
+      <p id="filter-status" class="small" aria-live="polite">Showing all 8 events.</p>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Events table, scrolls sideways on small screens">
+        <table class="events-table">
+          <caption class="visually-hidden">Cultural Fest 2026 events</caption>
+          <thead>
+            <tr><th scope="col">Event</th><th scope="col">Category</th><th scope="col">Date</th><th scope="col">Venue</th><th scope="col">Last date to register</th></tr>
+          </thead>
+          <tbody>
+            <tr data-category="Music">
+              <td><a href='event-details.html'>Battle of Bands</a></td>
+              <td>Music</td><td>18 Dec 2026</td><td>Open Air Theatre</td><td>10 Dec 2026</td>
+            </tr>
+            <tr data-category="Music">
+              <td>Solo Singing</td>
+              <td>Music</td><td>18 Dec 2026</td><td>Seminar Hall A</td><td>10 Dec 2026</td>
+            </tr>
+            <tr data-category="Dance">
+              <td>Nritya: Group Dance</td>
+              <td>Dance</td><td>19 Dec 2026</td><td>Main Auditorium</td><td>12 Dec 2026</td>
+            </tr>
+            <tr data-category="Dance">
+              <td>Solo Dance</td>
+              <td>Dance</td><td>19 Dec 2026</td><td>Main Auditorium</td><td>12 Dec 2026</td>
+            </tr>
+            <tr data-category="Drama">
+              <td>Nukkad Natak</td>
+              <td>Drama</td><td>19 Dec 2026</td><td>Central Courtyard</td><td>13 Dec 2026</td>
+            </tr>
+            <tr data-category="Drama">
+              <td>Mono Acting</td>
+              <td>Drama</td><td>20 Dec 2026</td><td>Seminar Hall B</td><td>13 Dec 2026</td>
+            </tr>
+            <tr data-category="Art">
+              <td>Live Sketching</td>
+              <td>Art</td><td>20 Dec 2026</td><td>Art Room 1</td><td>14 Dec 2026</td>
+            </tr>
+            <tr data-category="Art">
+              <td>Poster Making</td>
+              <td>Art</td><td>20 Dec 2026</td><td>Art Room 2</td><td>14 Dec 2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a class="btn" href="register.html">Register for an event</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Cultural Fest 2026</strong> &middot; Group B10 &middot; NIET Greater Noida</p>
+      <p class="small">Course: Web Designing (DCSE0152). Student prototype with sample data.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

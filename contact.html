@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact the Cultural Fest 2026 organisers.">
+  <title>Contact | Cultural Fest 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Cultural Fest 2026</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="container">
+        <h1>Contact the organisers</h1>
+        <p class="lead">Questions about events, timings or registration? Send us a message.</p>
+      </div>
+    </section>
+
+    <section class="container section contact-grid">
+      <form id="contact-form" class="form-card" novalidate>
+        <div class="form-grid">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Enter full name" data-rule="name">
+          <span class="error" id="name-error" role="alert"></span>
+          
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="Enter email address" data-rule="email">
+          <span class="error" id="email-error" role="alert"></span>
+          
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number" data-rule="phone">
+          <span class="error" id="phone-error" role="alert"></span>
+          
+        </div>
+        </div>
+        <div class="field">
+          <label for="message">Enquiry message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Type your question (at least 10 characters)" data-rule="message"></textarea>
+          <span class="error" id="message-error" role="alert"></span>
+        </div>
+        <button type="submit" class="btn">Send message</button>
+        <p id="form-success" class="success" role="status" hidden></p>
+      </form>
+
+      <aside class="info-box" aria-label="Organiser details">
+        <h2>Organiser details</h2>
+        <dl>
+          <dt>Committee</dt><dd>Cultural Fest 2026 Organising Committee</dd>
+          <dt>Email</dt><dd>culturalfest@example.com (sample)</dd>
+          <dt>Help desk</dt><dd>Main Gate Pavilion, 9 AM &ndash; 5 PM</dd>
+          <dt>Campus</dt><dd>NIET Greater Noida</dd>
+        </dl>
+      </aside>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Cultural Fest 2026</strong> &middot; Group B10 &middot; NIET Greater Noida</p>
+      <p class="small">Course: Web Designing (DCSE0152). Student prototype with sample data.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
